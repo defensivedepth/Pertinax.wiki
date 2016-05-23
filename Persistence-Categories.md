@@ -11,7 +11,8 @@ _The following are the various categories of persistence locations that the curr
 
 **Services** - _Shows all Autostart services on the system at the time of log generation_  
 -ELSA Query: groupby:path - Show all results outside of the System32 Folder - Stack  
--ELSA Query: groupby:company - Stack
+-ELSA Query: groupby:company - Stack  
+Malware Example: [Hupigon family backdoor](http://www.screencast.com/t/iOgQA1Vm1ilm)
 
 **Codecs**- _Shows all codecs loaded at the time of log generation_  
 -ELSA Query: groupby:path -  Stack
@@ -50,7 +51,8 @@ _The following are the various categories of persistence locations that the curr
 -ELSA Query: groupby:path -  Stack
 
 **Hijacks** - _Shows all image hijacks at the time of log generation_  
--ELSA Query: groupby:path - Closely review any entries
+-ELSA Query: groupby:path - Closely review any entries  
+Malware Example: [Adware hijacking Tasklist.exe](http://screencast.com/t/xYGiBigp)
 
 **WMI** - _WMI Entries at the time of log generation_  
 -ELSA Query: groupby:path -  Stack
