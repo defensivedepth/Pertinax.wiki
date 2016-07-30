@@ -22,7 +22,7 @@ The following is a rundown of the flags in use:
 
 **2) Normalization for Security Onion**
 
-A Powershell script normalizes the logs and appends them to the file, ar-normalized.log. The Powershell script can be found here:  
+A Powershell script normalizes the logs and appends them to the file, ar-normalized.log. The Powershell script can be found here:  https://github.com/defensivedepth/Pertinax/tree/master/normalize
 
 
 **3) Importation into Security Onion**
@@ -36,6 +36,6 @@ The OSSEC agent on the Collector system has been set to read the normalized log 
 
 The following parsers are being used for OSSEC & ELSA:
 
-ELSA:
+ELSA: https://github.com/defensivedepth/Pertinax/tree/master/parsers/elsa
 
-OSSEC:
+OSSEC: https://github.com/defensivedepth/Pertinax/tree/master/parsers/ossec
