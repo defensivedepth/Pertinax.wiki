@@ -5,7 +5,7 @@
 From the system designated as the Collector, logs are generated with the following batch file with the list.txt file containing hostnames of the target systems:
 
     for /f %%a in (list.txt) do (
-      psexec -accepteula \\%%a -c autorunsc.exe -accepteula -a * -hmst -ct * > Logs\%%a.csv
+      psexec -accepteula \\%%a -c autorunsc.exe -accepteula -a * -s -m -t -h -ct * > Logs\%%a.csv
     )
 
 This batch file loops through the each hostname in list.txt using psexec to remotely connect and run autorunsc. It saves the results under a local folder called Logs. Each resulting csv is named according to the hostname of the target system (as specified in list.txt)
